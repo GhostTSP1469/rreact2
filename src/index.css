@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/pagination";
+@import "swiper/css/effect-coverflow";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #0e0618;
+  font-family:
+    Rajdhani,
+    Orbitron,
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.45);
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #e014df;
+}
+
+.collection-swiper .swiper-slide {
+  height: auto;
+  padding: 10px 0 44px;
+}
+
+.privacy-section {
+  background:
+    radial-gradient(circle at 16% 2%, rgba(205, 21, 200, 0.23), transparent 22rem),
+    radial-gradient(circle at 88% 7%, rgba(38, 31, 101, 0.3), transparent 24rem),
+    radial-gradient(circle at 83% 96%, rgba(30, 21, 79, 0.34), transparent 25rem),
+    #0e0618;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
